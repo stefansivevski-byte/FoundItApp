@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#F57C00</color>
+    <color name="lost">#E53935</color>
+    <color name="found">#43A047</color>
+    <color name="background">#FAFAFA</color>
+    <color name="returned">#757575</color>
+</resources>

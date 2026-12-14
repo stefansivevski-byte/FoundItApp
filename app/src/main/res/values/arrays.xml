@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="categories">
+        <item>Wallet</item>
+        <item>Keys</item>
+        <item>Phone</item>
+        <item>Bag</item>
+        <item>Documents</item>
+        <item>Electronics</item>
+        <item>Clothing</item>
+        <item>Accessories</item>
+        <item>Other</item>
+    </string-array>
+</resources>
